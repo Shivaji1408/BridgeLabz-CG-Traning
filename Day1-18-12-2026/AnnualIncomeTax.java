@@ -13,7 +13,7 @@
 // Base Tax       : Rs 100000.00 Cess (4%)      : Rs 4000.00 Total Tax      : Rs 104000.00 Net Take-Home  : Rs 1296000.00
 
 
-public class Ques1{
+public class AnnualIncomeTax{
     public static double calculateTax(double income){
         if(income <= 300000){
             return 0;

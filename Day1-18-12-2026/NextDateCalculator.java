@@ -11,7 +11,7 @@
 // Sample Output
 // Next Date: 29-02-2024
 
-public class Ques3{
+public class NextDateCalculator{
     public static void main(String[] args) {
         int day = 28;
         int month = 02;

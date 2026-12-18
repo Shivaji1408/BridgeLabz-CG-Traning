@@ -13,7 +13,7 @@
 // Zone Base Charge  : Rs 1080.00 Heavy Fee (10%)   : Rs 108.00 Hazard Escort Fee : Rs 500.00 Priority Total    : Rs 2110.00
 
 
-public class Ques2{
+public class CargoMultiZoneCharges{
     public static double calculateFee(double weight, char direction){
         if(direction == 'N'){
             return weight * 12;    // charge -12/kg

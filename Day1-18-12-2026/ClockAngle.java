@@ -11,7 +11,7 @@
 // Sample Output
 // Smaller Hand Angle at 3:30 -> 75.0 degrees
 
-public class Ques4{
+public class ClockAngle{
     public static void main(String args[]){
         int hour = 11;
         int minutes = 10;
