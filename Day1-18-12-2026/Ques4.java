@@ -13,8 +13,10 @@
 
 public class Ques4{
     public static void main(String args[]){
-        int hour = 3;
-        int minutes = 30;
+        int hour = 11;
+        int minutes = 10;
+        // int hour = 3;
+        // int minutes = 30;
         double hourAngle = (hour % 12) * 30 + (minutes * 0.5);
         double minuteAngle = (minutes * 6);
         double change = Math.abs(hourAngle - minuteAngle);
