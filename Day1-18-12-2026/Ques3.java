@@ -12,7 +12,52 @@
 // Next Date: 29-02-2024
 
 public class Ques3{
-    public static void main(String args[]){
-        
+    public static void main(String[] args) {
+        int day = 28;
+        int month = 02;
+        int year = 2024;
+
+        int daysInMonth;
+
+        // Find days in the current month
+        if (month == 2) {
+
+            // Check leap year
+            if (year % 400 == 0 ||
+                (year % 4 == 0 && year % 100 != 0)) {
+                daysInMonth = 29;
+            } else {
+                daysInMonth = 28;
+            }
+
+        } else if (month == 4 || month == 6 ||
+                   month == 9 || month == 11) {
+
+            daysInMonth = 30;
+
+        } else {
+
+            daysInMonth = 31;
+        }
+
+        // Calculate next date
+        if (day < daysInMonth) {
+
+            day++;
+
+        } else {
+
+            day = 1;
+
+            if (month == 12) {
+                month = 1;
+                year++;
+            } else {
+                month++;
+            }
+        }
+
+        // Print next date
+        System.out.printf("Next Date: %02d-%02d-%04d",day, month, year);
     }
 }
