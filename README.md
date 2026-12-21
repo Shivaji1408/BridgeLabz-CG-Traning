@@ -22,10 +22,21 @@ Continued practicing decision-making, formulas, and geometry:
 - [QuadraticEquationRoots.java](Day2-19-12-2026/QuadraticEquationRoots.java) — Determine the nature of quadratic roots and calculate their values.
 - [WarehouseCorner.java](Day2-19-12-2026/WarehouseCorner.java) — Check whether two rectangular zones overlap and calculate their overlapping area.
 
+### Day 3 — 21 December 2026
+
+Practiced permission flags, change calculation, academic results, thermostat modes, and tiered billing:
+
+- [AccessRightsChecker.java](Day3-21-12-2026/AccessRightsChecker.java) — Decode numeric permission codes and report view, edit, and delete access.
+- [CoinAndNoteBreakdown.java](Day3-21-12-2026/CoinAndNoteBreakdown.java) — Calculate change and break it into the minimum required Indian notes and coins.
+- [ScoreAndStandingConverter.java](Day3-21-12-2026/ScoreAndStandingConverter.java) — Convert subject marks to percentage and score, and determine academic standing.
+- [ThermostatModeSelector.java](Day3-21-12-2026/ThermostatModeSelector.java) — Select the thermostat mode based on season and room temperature.
+- [WaterSupplyBill.java](Day3-21-12-2026/WaterSupplyBill.java) — Calculate commercial water usage charges with rebates and high-usage levies.
+
 ## Repository Structure
 
 ```text
 Day1-18-12-2026/
 Day2-19-12-2026/
+Day3-21-12-2026/
 README.md
 ```
