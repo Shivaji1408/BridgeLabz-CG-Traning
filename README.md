@@ -32,11 +32,19 @@ Practiced permission flags, change calculation, academic results, thermostat mod
 - [ThermostatModeSelector.java](Day3-21-12-2026/ThermostatModeSelector.java) — Select the thermostat mode based on season and room temperature.
 - [WaterSupplyBill.java](Day3-21-12-2026/WaterSupplyBill.java) — Calculate commercial water usage charges with rebates and high-usage levies.
 
+### Day 4 — 22 December 2026
+
+Practiced train arrival time calculations and parcel delivery priority scoring:
+
+- [ParcelDeliveryPriorityAssigner.java](Day4-22-12-2026/ParcelDeliveryPriorityAssigner.java) — Calculate parcel priority points and assign an urgent, fast, or standard delivery tier.
+- [TrainArrivalTime.java](Day4-22-12-2026/TrainArrivalTime.java) — Add a journey duration to a 24-hour departure time and calculate day rollover.
+
 ## Repository Structure
 
 ```text
 Day1-18-12-2026/
 Day2-19-12-2026/
 Day3-21-12-2026/
+Day4-22-12-2026/
 README.md
 ```
