@@ -39,6 +39,25 @@ Practiced train arrival time calculations and parcel delivery priority scoring:
 - [ParcelDeliveryPriorityAssigner.java](Day4-22-12-2026/ParcelDeliveryPriorityAssigner.java) — Calculate parcel priority points and assign an urgent, fast, or standard delivery tier.
 - [TrainArrivalTime.java](Day4-22-12-2026/TrainArrivalTime.java) — Add a journey duration to a 24-hour departure time and calculate day rollover.
 
+### Day 5 — 23 December 2026
+
+Practiced arrays and 2D grids with matrix transformations, streak calculations, and pattern searches:
+
+- [ClockwiseFloorRotator.java](Day5-23-12-2026/ClockwiseFloorRotator.java) — Rotate a 3-by-3 grid 90 degrees clockwise.
+- [DailyProfitBestUnbrokenStreak.java](Day5-23-12-2026/DailyProfitBestUnbrokenStreak.java) — Find the largest sum of a contiguous profit/loss streak.
+- [GridRowZeroCleaner.java](Day5-23-12-2026/GridRowZeroCleaner.java) — Zero out rows and columns containing original zero values.
+- [LongestConsecutiveRunSpotter.java](Day5-23-12-2026/LongestConsecutiveRunSpotter.java) — Find the longest consecutive whole-number sequence.
+- [PascalRowBuilder.java](Day5-23-12-2026/PascalRowBuilder.java) — Generate and print the first five rows of Pascal's triangle.
+- [SaddlePointSpotter.java](Day5-23-12-2026/SaddlePointSpotter.java) — Find a row minimum that is also a column maximum.
+- [SpiralClockwisePattern.java](Day5-23-12-2026/SpiralClockwisePattern.java) — Print a 3-by-3 grid in clockwise inward spiral order.
+- [StockPriceSingleBuySellBestProfit.java](Day5-23-12-2026/StockPriceSingleBuySellBestProfit.java) — Calculate the maximum profit from one buy and one later sell.
+
+### Day 6 — 24 December 2026
+
+Practiced nested loops and symmetric pattern printing:
+
+- [HollowSymmetricalDiamond.java](Day6-24-12-2026/HollowSymmetricalDiamond.java) — Print a 7-row hollow diamond using a symmetric star border.
+
 ## Repository Structure
 
 ```text
@@ -46,5 +65,7 @@ Day1-18-12-2026/
 Day2-19-12-2026/
 Day3-21-12-2026/
 Day4-22-12-2026/
+Day5-23-12-2026/
+Day6-24-12-2026/
 README.md
 ```
